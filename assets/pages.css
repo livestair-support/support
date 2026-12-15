@@ -189,15 +189,6 @@ details[open] summary::after { background-size: 100% 2px, 0 0; }
 .answer { padding: 0 1.8rem 1.3rem 0; }
 .jump { display: none; }
 .side p { font-size: .91rem; margin-top: .6rem; }
-.side .status {
-  display: flex;
-  align-items: center;
-  gap: .4rem;
-  margin: .8rem 0 .25rem;
-  color: var(--accent);
-  font-weight: bold;
-}
-.status svg { width: 1.15rem; height: 1.15rem; flex: none; }
 .side h3 { font-size: 1rem; margin-top: 1.3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
 .side .minor { font-size: .83rem; }
 .sample {
@@ -228,6 +219,7 @@ details[open] summary::after { background-size: 100% 2px, 0 0; }
   text-align: center;
   cursor: pointer;
 }
+.copy { background: var(--paper); color: var(--accent); border: 1px solid var(--accent); }
 .copy[hidden] { display: none; }
 .copy:hover, .form-link:hover { filter: brightness(.92); }
 #result:empty { margin-top: 0; }
